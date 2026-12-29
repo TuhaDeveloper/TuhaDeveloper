@@ -1,75 +1,41 @@
-<h1 align="center">Hi 👋, I'm Jahidul Islam Toha</h1>
-<h3 align="center">Full-Stack Web Developer | Laravel (Backend Focus) | React (Frontend) | REST API Development | Scalable Web Applications</h3>
+# Hi, I'm Jahidul Islam Tuha 👋
 
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=tuhadeveloper&label=Profile%20views&color=0e75b6&style=flat" alt="tuhadeveloper" /> 
-</p>
+**Full-Stack Web Developer — Laravel (backend) + React / Next.js (frontend)**
 
-- 🔭 I’m currently working on **Laravel-based web applications**
-- 🌱 Currently focused on **Laravel (Backend Development), REST APIs & React for frontend**
-- 👨‍💻 All of my projects are available at [https://tohadeveloper.vercel.app](https://tohadeveloper.vercel.app)
-- 💬 Ask me about **Laravel, PHP, React, REST APIs, Web Development**
-- 📫 How to reach me **jahid2005tuha@gmail.com**
+I build practical web applications for real businesses: e-commerce with POS
+and accounting, REST APIs, and clean, fast frontends.
 
-<h3 align="left">Connect with me:</h3>
+- 🔭 Currently building: **AgriCare** — Next.js frontend + Laravel REST API
+- 🌱 Currently learning: **React & Next.js** in depth (2026 roadmap)
+- 💼 Featured work: cosmetics e-commerce platform with POS, COD accounting,
+  order returns and SSLCommerz payments (Laravel)
+- 🏢 IMBD Agency Ltd · Dhaka, Bangladesh
+- 🌐 Portfolio: https://tohadeveloper.vercel.app/
+- 📫 Email: jahid2005tuha@gmail.com
+- 💬 Ask me about: Laravel, PHP, REST APIs, React, Next.js, TypeScript
+
+## Tech Stack
+
+**Backend:** PHP · Laravel · REST APIs · MySQL
+**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML · CSS
+**Tools:** Git · Vite · Composer · npm
+
+### Languages and Tools:
 <p align="left">
-<a href="https://twitter.com/alwaystoha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="alwaystoha" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/jahidulislamtuha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jahidulislamtuha" height="30" width="40" /></a>
-<a href="https://fb.com/alwaystoha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="alwaystoha" height="30" width="40" /></a>
+  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/></a>
+  <a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="laravel" width="40" height="40"/></a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
+  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
+## Connect
 
-  <!-- Core Backend -->
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-  </a>
-
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="laravel" width="40" height="40"/>
-  </a>
-
-  <!-- Frontend -->
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-
-  <!-- Future Frontend -->
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-
-  <!-- Database -->
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-
-  <!-- Tools -->
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-
-</p>
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tuhadeveloper&show_icons=true&locale=en&layout=compact" alt="tuhadeveloper" /></p> -->
-
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tuhadeveloper&" alt="tuhadeveloper" /></p>
-
-
+- LinkedIn: https://linkedin.com/in/jahidulislamtuha
+- Portfolio: https://tohadeveloper.vercel.app/
+- Email: jahid2005tuha@gmail.com
