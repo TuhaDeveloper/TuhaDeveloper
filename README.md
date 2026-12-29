@@ -11,7 +11,7 @@ I ship software businesses run on: e-commerce platforms with POS and accounting,
 | [Cosmetics E-commerce Platform](https://github.com/TuhaDeveloper/cosmatic-ecommerce) | Production commerce system — POS, COD accounting, chart of accounts, salary journal, order returns, SSLCommerz payments | Laravel · Blade · Tailwind · MySQL |
 | [AgriCare](https://github.com/TuhaDeveloper/agricare) + [API](https://github.com/TuhaDeveloper/agricare-api) | Agriculture platform with a Next.js frontend on a Laravel REST API | Next.js · TypeScript · Laravel |
 | [Ayra Studio](https://github.com/TuhaDeveloper/ayrastudio) | Studio web platform with API layer | Laravel · TypeScript |
-| BD Reminder | WhatsApp-based personal & team reminder automation — scheduled reminders, completion tracking, manager summaries | WhatsApp automation · Laravel |
+| whatsapp Automation  | WhatsApp-based personal & team reminder automation — scheduled reminders, completion tracking, manager summaries | WhatsApp automation · Laravel |
 
 ## What I Build
 
