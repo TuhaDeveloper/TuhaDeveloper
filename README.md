@@ -1,26 +1,33 @@
-# Hi, I'm Jahidul Islam Tuha 👋
+# Jahidul Islam Tuha
 
-**Full-Stack Web Developer — Laravel (backend) + React / Next.js (frontend)**
+**Full-Stack Developer building production web apps and AI-powered products — Laravel · React / Next.js · Automation**
 
-I build practical web applications for real businesses: e-commerce with POS
-and accounting, REST APIs, and clean, fast frontends.
+I ship software businesses run on: e-commerce platforms with POS and accounting, REST APIs, and WhatsApp/AI automation that removes manual work. Based in Dhaka, building at **IMBD Agency Ltd** — from database and API design to the frontend customers actually use.
 
-- 🔭 Currently building: **AgriCare** — Next.js frontend + Laravel REST API
-- 🌱 Currently learning: **React & Next.js** in depth (2026 roadmap)
-- 💼 Featured work: cosmetics e-commerce platform with POS, COD accounting,
-  order returns and SSLCommerz payments (Laravel)
-- 🏢 IMBD Agency Ltd · Dhaka, Bangladesh
-- 🌐 Portfolio: https://tohadeveloper.vercel.app/
-- 📫 Email: jahid2005tuha@gmail.com
-- 💬 Ask me about: Laravel, PHP, REST APIs, React, Next.js, TypeScript
+## Featured Work
 
-## Tech Stack
+| Project | What it is | Stack |
+|---|---|---|
+| [Cosmetics E-commerce Platform](https://github.com/TuhaDeveloper/cosmatic-ecommerce) | Production commerce system — POS, COD accounting, chart of accounts, salary journal, order returns, SSLCommerz payments | Laravel · Blade · Tailwind · MySQL |
+| [AgriCare](https://github.com/TuhaDeveloper/agricare) + [API](https://github.com/TuhaDeveloper/agricare-api) | Agriculture platform with a Next.js frontend on a Laravel REST API | Next.js · TypeScript · Laravel |
+| [Ayra Studio](https://github.com/TuhaDeveloper/ayrastudio) | Studio web platform with API layer | Laravel · TypeScript |
+| BD Reminder | WhatsApp-based personal & team reminder automation — scheduled reminders, completion tracking, manager summaries | WhatsApp automation · Laravel |
 
-**Backend:** PHP · Laravel · REST APIs · MySQL
-**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML · CSS
+## What I Build
+
+- **Business systems** — e-commerce, POS, accounting, inventory and order workflows that replace spreadsheets and manual follow-up
+- **APIs & backends** — Laravel REST APIs designed for real products: auth, payments, queues, caching
+- **Modern frontends** — React / Next.js interfaces that are fast, clean and conversion-focused
+- **AI & automation** — AI-assisted content pipelines, agent workflows and WhatsApp automation integrated into everyday business operations
+
+## Stack
+
+**Backend:** Laravel · PHP · REST APIs · MySQL · Queues · SSLCommerz
+**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS
+**AI & Automation:** AI APIs & agents · WhatsApp automation · AI content pipelines
 **Tools:** Git · Vite · Composer · npm
 
-### Languages and Tools:
+### Languages and Tools
 <p align="left">
   <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/></a>
   <a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="laravel" width="40" height="40"/></a>
@@ -36,6 +43,7 @@ and accounting, REST APIs, and clean, fast frontends.
 
 ## Connect
 
-- LinkedIn: https://linkedin.com/in/jahidulislamtuha
-- Portfolio: https://tohadeveloper.vercel.app/
-- Email: jahid2005tuha@gmail.com
+- 🌐 Portfolio: https://tohadeveloper.vercel.app/
+- 💼 LinkedIn: https://linkedin.com/in/jahidulislamtuha
+- 📫 Email: jahid2005tuha@gmail.com
+- 📍 IMBD Agency Ltd · Dhaka, Bangladesh
